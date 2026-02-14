@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Story - Long Distance Valentine</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://gallery.yopriceville.com/var/resizes/Backgrounds/Beautiful_Romantic_Background_with_Heart_and_Roses.jpg?m=1629826016') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  position: relative;
+}
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.15);
+  pointer-events: none;
+}
+.heart {
+  position: absolute;
+  font-size: 1.8rem;
+  color: rgba(255,0,77,0.6);
+  animation: floatHeart linear infinite;
+}
+@keyframes floatHeart {
+  0% { transform: translateY(100vh) translateX(0) rotate(0deg); opacity: 0.3; }
+  50% { opacity: 0.7; }
+  100% { transform: translateY(-100px) translateX(50px) rotate(360deg); opacity: 0; }
+}
+.book {
+  width: 90%;
+  max-width: 400px;
+  height: 75%;
+  max-height: 600px;
+  position: relative;
+  perspective: 2500px;
+  border-radius: 20px;
+}
+.book::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 25px;
+  height: 100%;
+  background: linear-gradient(120deg, #8B5E3C, #C06C84);
+  border-radius: 12px 0 0 12px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.4), 2px 0 5px rgba(0,0,0,0.3);
+  z-index: 20;
+}
+.page {
+  width: 90%;
+  height: 90%;
+  position: absolute;
+  top: 5%;
+  left: 20px;
+  padding: 25px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #e5c1c9;
+  transform-origin: left;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 1s cubic-bezier(0.4,0,0.2,1), box-shadow 1s, z-index 0.5s;
+  z-index: 1;
+  background: linear-gradient(to bottom, #fffaf0 0%, #fff0e0 100%);
+  overflow: hidden;
+}
+.page h2 { 
+  font-family: 'Georgia', serif;
+  text-align: center; 
+  color: #ff3366; 
+  margin-bottom: 16px; 
+  font-size: 2.6rem;
+}
+.page .content { 
+  font-family: Arial, Helvetica, sans-serif; /* prosty font dla treści */
+  font-size: 1.5rem; 
+  line-height: 1.8; 
+  overflow-y: auto;      
+  max-height: 78%;       
+  padding: 20px;    
+  background: rgba(255, 250, 240, 0.85);
+  border-radius: 8px;
+}
+.page button {
+  margin-top: 25px;
+  padding: 12px 18px; 
+  border: none;
+  background: #c06c84;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: center;
+  font-size: 1.3rem;
+}
+.page.flipped {
+  transform: rotateY(-180deg) translateX(-15px) translateZ(15px) rotateX(1deg);
+  z-index: 0;
+  box-shadow: 10px 15px 50px rgba(0,0,0,0.45);
+  pointer-events: none;
+}
+.page:nth-child(1) { z-index:11; }
+.page:nth-child(2) { z-index:10; }
+.page:nth-child(3) { z-index:9; }
+.page:nth-child(4) { z-index:8; }
+.page:nth-child(5) { z-index:7; }
+.page:nth-child(6) { z-index:6; }
+.page:nth-child(7) { z-index:5; }
+.page:nth-child(8) { z-index:4; }
+.page:nth-child(9) { z-index:3; }
+.page:nth-child(10) { z-index:2; }
+.page:nth-child(11) { z-index:1; }
+@media (max-width: 480px){
+  .page h2 { font-size: 2.2rem; }
+  .page .content { font-size: 1.4rem; line-height: 1.9; }
+  .page button { font-size: 1.2rem; padding: 12px 16px; }
+}
+</style>
+</head>
+<body>
+
+<div class="heart" style="left:5%; animation-duration:7s;">❤️</div>
+<div class="heart" style="left:25%; animation-duration:9s;">❤️</div>
+<div class="heart" style="left:50%; animation-duration:6s;">❤️</div>
+<div class="heart" style="left:70%; animation-duration:8s;">❤️</div>
+<div class="heart" style="left:85%; animation-duration:10s;">❤️</div>
+
+<div class="book">
+
+<!-- PAGE 1 -->
+<div class="page" id="page1">
+<h2>A Letter for You</h2>
+<div class="content">
+I want to begin this letter by telling you how deeply you touch my heart, even though we have never met in person. The miles that separate us do not diminish the intensity of my feelings; in fact, they have made them grow stronger every day. I imagine your long hair cascading down like a waterfall, your sparkling blue eyes catching the light in ways that make me smile uncontrollably, and your laughter echoing in my mind. Our conversations, though typed across screens, carry the warmth, the tenderness, and the authenticity that no physical presence could surpass. I cherish every word you send me, every story you share, every moment you allow me glimpses into your life. It is remarkable how love can flourish in the digital space, how hearts can connect without ever touching. I dream of the day when I can finally look into your eyes in person, hold your hand, and tell you everything I have felt for months, years, across thousands of messages and calls. Until then, every thought, every daydream, every longing keeps our love alive. I think about the personality that you show me, your kindness, your clever humor, your empathy, and your bravery. I imagine your soft voice reading this letter, your smile as you recognize my words, and the warmth spreading in your heart as you feel my presence from afar. Our love story may be unconventional, forged across distance, but it is no less real, no less passionate, and no less beautiful. Every sleepless night thinking of you, every message sent, every shared joke, every whispered "I love you" in our private chats builds the foundation of something extraordinary. Even though I cannot touch you yet, I feel closer to you than I have felt to anyone in my life. You have become my heart, my joy, my reason to smile in ways words cannot fully capture. I am endlessly grateful for your presence in my life, even if it is virtual for now, because it has transformed my world completely, filling it with light, hope, and a love that grows stronger with each passing day. Distance has taught me patience, anticipation, and the true power of connection. You are extraordinary, and I feel infinitely lucky to have your heart intertwined with mine. I imagine our shared dreams, the future we will build, and the moments we will experience together when finally, the distance no longer matters. Until that day, I will continue to treasure every word, every smile, and every memory we create in our digital sanctuary, holding you close in every thought and feeling I have. You are my love, my inspiration, and my forever Valentine.
+</div>
+<button onclick="nextPage(1)">Next ❤️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+<h2>Your Smile in My Mind</h2>
+<div class="content">
+Every morning, when I wake up, my mind wanders to your smile. I imagine the curve of your lips, the warmth in your eyes, the gentle glow that surrounds you, even across the miles. Our conversations are the highlight of my days, the moments that give me joy, and the comfort I seek when loneliness threatens. I replay in my mind your jokes, your laughter, your soft sighs, and I feel closer to you with each memory. I think about your courage and your heart, the way you care so deeply for people around you, the way you express empathy and understanding with a simple word, a message, a kind gesture. Even though I have never held your hand, I feel your presence in a way that transcends screens and technology. I imagine us walking together in a park, sharing a coffee, laughing uncontrollably at a private joke that no one else could understand. I picture your blue eyes reflecting the sunlight, your hair blowing in the wind, your hand brushing gently against mine. These mental images sustain me, filling me with warmth, happiness, and longing. Our love has grown patiently, carefully, across distance, proving that connection is about more than proximity. The words we exchange carry the weight of our emotions, and every letter, every message, every call strengthens the bond we share. I think about the future, about the day we finally meet, and I feel excitement, anticipation, and a little nervousness, imagining how perfect it will be to finally see you in person. But even now, I treasure every part of this journey, every step we take toward each other, every shared thought, every expressed feeling. The distance has not weakened us; it has sharpened our understanding, deepened our respect, and built a love that is resilient, patient, and unwavering. I cannot wait for the day we transform our long-distance story into a shared reality, but until then, I keep your smile alive in my heart, imagining it, cherishing it, and letting it inspire every moment of my days. You are my light, my inspiration, and my truest joy, even from afar.
+</div>
+<button onclick="nextPage(2)">Next ❤️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+<h2>Moments I Cherish</h2>
+<div class="content">
+I remember every detail you have shared with me, and I cherish each one as if it were a tangible memory. I imagine the little things about you—how your hair falls, the way you tilt your head when thinking, the softness in your voice, the way you light up when excited. Every story you tell me becomes a thread in the fabric of our relationship, creating a tapestry rich with emotion, intimacy, and understanding. Even across thousands of miles, I feel connected to you in ways that words cannot fully capture. Each message we exchange, each moment of vulnerability, each playful tease brings us closer and strengthens my affection for you. I think about the times you have comforted me, even virtually, the way your words reach my heart, the way your empathy and understanding make me feel safe, seen, and valued. I imagine holding your hand, feeling the warmth of your presence, the gentle squeeze that reassures, the smile that speaks volumes without words. Until that day, I hold these images close, allowing my imagination to bridge the gap, and my heart to grow fonder with each passing day. Love, true love, does not depend solely on proximity; it depends on attention, care, patience, and emotional intimacy. With you, I have discovered that love can thrive, even when separated by distance, even when we have never met physically. I look forward to the day we share real, tangible moments, but until then, I savor every digital interaction, every shared secret, every heartfelt message. These moments form the foundation of a love that is patient, resilient, and unwavering. I hold you in my thoughts, my dreams, and my heart, and I know that the miles will eventually become a memory, and our connection will blossom into the beautiful reality we have imagined together.
+</div>
+<button onclick="nextPage(3)">Next ❤️</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+<h2>Whispers Across the Distance</h2>
+<div class="content">
+Even though we are far apart, I feel your whispers in my heart. The way we communicate—the jokes, the laughter, the heartfelt confessions—echo across the miles and leave a lasting imprint on my soul. I imagine you reading this letter, feeling my words, sensing my emotions, knowing that my thoughts are entirely consumed by you. I picture the tenderness in your gestures, the patience in your words, the warmth in your responses, and I feel our hearts intertwining despite the physical separation. Long-distance love is a test of patience, resilience, and unwavering commitment, and every day we pass strengthens our bond. I think about your quirks, the way you share your thoughts, your dreams, your fears, and I am constantly amazed by the depth, intelligence, and beauty of your character. Even though we cannot share a physical embrace yet, I feel wrapped in your care, enveloped by your love, and supported in every endeavor. I imagine us walking under a sunset, your hair flowing gently in the wind, your hand slipping into mine naturally, and the quiet joy that comes from simply being together. These imagined moments are treasures, sustaining me, inspiring me, and filling my heart with warmth. The distance cannot diminish the intensity of our connection; rather, it sharpens our understanding, deepens our appreciation, and strengthens the commitment we have toward one another. Every shared smile, every loving message, every joke and heartfelt confession brings us closer, proving that love can transcend distance, technology, and time. Our story is unique, extraordinary, and beautiful, and I carry it in my heart every single day.
+</div>
+<button onclick="nextPage(4)">Next ❤️</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+<h2>The Spark in Your Eyes</h2>
+<div class="content">
+Your eyes are the windows to your soul, and even across screens, I feel their spark. I imagine the color, the light, the subtle glimmer that makes my heart race every time I picture it. The way you express joy, curiosity, kindness, and affection through your eyes fascinates me endlessly. I think about the conversations we have had, the dreams we have shared, the laughter, and even the silence, and I realize how deeply connected we are. Though we have never met physically, I feel the intensity of our bond, the warmth of your heart, and the sincerity of your love. Each interaction brings us closer, bridging the gap that distance has imposed upon us. I dream of holding you close, feeling your presence, your heartbeat, and your breath mingling with mine. Until that day comes, I treasure every moment we share digitally, every confession, every message, every thought sent across time and space. You have become my light, my joy, my partner in imagination and in heart. Your blue eyes, your laughter, your thoughtful words, and the gentle ways you care for me and others inspire me to love more fully, live more openly, and hope for a future together with unwavering faith. This spark you carry is not diminished by distance—it grows, fuels, and warms our hearts, giving us the strength to persist, to dream, and to believe in the beauty of our love. I carry you in my thoughts, in my imagination, and in every beat of my heart, counting the days until distance is no longer a barrier and our love story becomes tangible, real, and everlasting.
+</div>
+<button onclick="nextPage(5)">Next ❤️</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+<h2>Shared Dreams</h2>
+<div class="content">
+Every time we talk about our dreams, I feel the depth of our connection grow stronger. I imagine the plans we will make together, the places we will visit, the quiet mornings sipping coffee side by side, and the laughter echoing through our home. Even though these dreams are for a future we have yet to experience physically, they feel real, vibrant, and alive in my heart. Your ideas, hopes, and visions inspire me daily, filling my thoughts with warmth and excitement. I think about the way you describe your favorite moments, your passions, and the things that make you smile, and it makes me want to create a life with you that encompasses all of them. The long-distance nature of our love has taught me patience, faith, and the ability to imagine every detail as vividly as if it were happening now. I picture your face lighting up with joy, your hair catching the sunlight, your eyes sparkling with excitement as we explore new horizons together. Every conversation about our shared dreams builds the foundation of a reality I cannot wait to step into. Your presence, even virtually, encourages me to be more open, more expressive, and more willing to envision a future filled with love, joy, and adventure. I cherish the intimacy of our discussions, the way we share our inner thoughts and aspirations, and the trust we place in one another to dream boldly, without fear. Even though miles separate us, I feel as though you are here with me, participating in every imagined journey, holding my hand through every adventure, laughing at every mishap, and celebrating every triumph. These dreams are our sanctuary, a place where distance cannot interfere, and where our love flourishes freely. I carry each of them in my heart, nurturing the hope that one day we will turn these dreams into tangible memories, side by side, creating a life together that is every bit as magical as the one we envision now. Until that day, I live within the richness of these shared aspirations, grateful for the bond we have created and the love that continues to blossom despite the miles that lie between us. You have become my inspiration, my co-dreamer, and my partner in heart, mind, and spirit.
+</div>
+<button onclick="nextPage(6)">Next ❤️</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page" id="page7">
+<h2>Your Strength and Kindness</h2>
+<div class="content">
+I am constantly amazed by the strength and kindness you show, even from afar. You carry a warmth in your words, a compassion in your messages, and a patience that fills every interaction with comfort and reassurance. Even though we have never met in person, your character shines brightly through every thought you share, every memory you recount, and every joke or story you tell me. I think about the way you care for others, the empathy you show, and the thoughtfulness that underpins your actions, and it fills me with admiration and love. Our long-distance love has made me see the power of emotional presence, of caring without needing to be physically close, and of supporting each other through words, attentiveness, and the sharing of our hearts. I picture the day we meet and how that strength will translate into tangible gestures—the holding of hands, the comforting embrace, the gentle reassurance in moments of uncertainty. Even now, though separated by miles, I feel supported, cherished, and understood in ways that transcend distance. Your kindness inspires me to grow, to love more openly, and to approach life with generosity, empathy, and patience. The way you express your feelings, your attentiveness to my thoughts, and your ability to make me feel safe and valued all strengthen the bond we share. Each day, I find myself falling deeper in love with the essence of who you are, the qualities that make you uniquely remarkable. I imagine our future filled with shared laughter, mutual support, and the celebration of our combined strengths. The miles cannot diminish the love I feel for you; rather, they magnify my appreciation for the depth of your heart, your unwavering spirit, and the beauty that lies within you. I am grateful for the privilege of knowing you, even from afar, and I treasure every message, every word, every shared moment that contributes to the foundation of a love that is patient, enduring, and extraordinary. You have become my confidante, my heart, and my inspiration in ways that no one else ever could. I carry your strength and kindness with me every day, and I hope to reciprocate it fully when the distance no longer separates us.
+</div>
+<button onclick="nextPage(7)">Next ❤️</button>
+</div>
+
+<!-- PAGE 8 -->
+<div class="page" id="page8">
+<h2>Little Moments</h2>
+<div class="content">
+Even the smallest moments we share are precious beyond measure. The simple messages that start my morning, the goodnight texts that end my day, the tiny jokes that make me laugh until my stomach hurts—all of these are treasured fragments of our love. Though we are far apart, these little interactions create a tapestry of intimacy that is just as real, just as meaningful, as if we were sitting together in the same room. I think about your expressions when you tell me a story, your excitement when you share a success, your laughter when we tease each other playfully, and I feel a deep connection that distances cannot break. Every “I miss you” carries weight and warmth; every shared secret strengthens the foundation of trust, honesty, and vulnerability that defines our relationship. I imagine our future filled with these little moments multiplied a thousand times over—the morning coffees, the walks through quiet streets, the shared smiles and glances that communicate love without a single word. The distance has heightened my appreciation for these small details, making every gesture, every message, and every thought feel significant, sacred, and unforgettable. I cherish the way we communicate, the care we take in expressing our emotions, and the patience we extend to each other when misunderstandings arise. These little moments, though simple in appearance, are the building blocks of a deep, enduring love. I hold them close, letting them fuel my hope, my anticipation, and my unwavering belief that one day, we will live these moments physically, side by side. Until that day, I treasure the richness of our interactions, the creativity of our conversations, and the beauty of our shared imagination. You have become my daily joy, my heart’s delight, and the embodiment of love that transcends space, time, and distance. Every message, every shared thought, every playful tease and tender word carries me through the miles and reminds me of the extraordinary bond we share. I look forward to the countless little moments we will create together when the distance finally dissolves and our love blossoms fully in the real world.
+</div>
+<button onclick="nextPage(8)">Next ❤️</button>
+</div>
+
+<!-- PAGE 9 -->
+<div class="page" id="page9">
+<h2>Heartfelt Conversations</h2>
+<div class="content">
+Our conversations are the lifeblood of our connection, the threads that weave our hearts together across the miles. I treasure every story you tell me, every detail of your day, every confession of your thoughts and feelings. Even when we discuss mundane things, I feel a closeness that is profound, intimate, and deeply moving. I imagine your expressions as you type, the way your eyebrows move, your lips curling into a smile, and I feel the presence of your personality filling the space around me. Our dialogue is more than words—it is trust, affection, playfulness, and emotional resonance that transcends the physical absence. I imagine the day we finally meet, and how these conversations will continue in person, enriched by touch, tone, and the subtleties of body language. Until that moment, I hold every interaction close, letting it nourish my heart, strengthen my patience, and deepen my love for you. Each heartfelt exchange reminds me of the unique, extraordinary bond we share, one that cannot be measured by distance or time. I think about the way you listen, the thoughtfulness of your replies, and the joy that radiates through your words. Even though we have never been in the same room, I feel understood, cherished, and loved in a way that many never experience in their entire lives. These conversations are sacred, building a love that is resilient, intentional, and overflowing with care. They remind me that true intimacy is not just physical; it is emotional, intellectual, and spiritual. I am endlessly grateful for the depth, the patience, and the beauty of our connection, for the love that thrives despite separation, and for the unwavering hope that one day we will be together, finally experiencing in person what we have built so brilliantly through words, thoughts, and shared heartbeats across the distance.
+</div>
+<button onclick="nextPage(9)">Next ❤️</button>
+</div>
+
+<!-- PAGE 10 -->
+<div class="page" id="page10">
+<h2>Love in Every Step</h2>
+<div class="content">
+Every day, I feel you with me, guiding me, inspiring me, and reminding me that love is not about proximity—it is about attention, care, and commitment. I imagine walking through life with you, supporting each other, laughing, and comforting one another in ways that only we can understand. Even now, across the distance, I feel our love growing stronger, more resilient, and more beautiful than I could have ever imagined. I think about your long hair flowing in the breeze, your captivating blue eyes reflecting the light of joy, your smile that brightens my darkest days, and I feel an overwhelming sense of gratitude for your presence in my life. Our shared experiences, even virtual ones, have taught me patience, empathy, and the power of anticipation. I dream of the moments we will finally share in person—the quiet mornings, the laughter over trivial things, the tender touches, the long embraces that speak more than words ever could. Every step of our journey, every message, every heartfelt declaration of affection has been a building block of a love that is extraordinary in every sense. You have become my inspiration, my confidante, my closest friend, and my greatest joy. The distance may challenge us, but it also reveals the strength, depth, and endurance of our love. I am proud of what we have built, of the patience we have cultivated, and of the unshakeable belief that one day we will merge our worlds fully. Until that day, I hold your heart close to mine in every thought, every message, every beat of my own heart. I carry you with me, cherish you endlessly, and await the day when the distance becomes a memory, and our love blossoms fully into the life we have imagined together. Every step we take now is with you in mind, and every step forward is a step toward a shared, beautiful reality.
+</div>
+<button onclick="nextPage(10)">Next ❤️</button>
+</div>
+
+<!-- PAGE 11 -->
+<div class="page" id="page11">
+<h2>Forever Yours</h2>
+<div class="content">
+And finally, as I write these words, I want you to know that my commitment to you is unshakeable. Our love, nurtured across thousands of miles, is a testament to the power of patience, trust, and unwavering devotion. I imagine the day we finally meet, the embrace that will melt all distance away, the smiles, the laughter, and the quiet moments of comfort that will follow. I picture our lives intertwined, walking together through the seasons, facing challenges and celebrating victories hand in hand. I promise to continue loving you with all that I am, to support your dreams, to honor your heart, and to be your partner in every way possible. Distance may have delayed our physical togetherness, but it has strengthened the core of our bond, made our love resilient, and taught me that emotional intimacy can flourish even without touch. I carry your heart with me, hold your words close, and imagine your presence in every fleeting moment of my day. You are my muse, my inspiration, and the most extraordinary part of my life. I am forever yours, devoted in thought, in spirit, and in anticipation of the day we will finally close the gap that separates us. Every message, every conversation, every shared secret has been a thread weaving a tapestry of love that I treasure beyond words. Thank you for your patience, your heart, your laughter, and your unwavering affection. I look forward to a future where the distance no longer matters, where we can share every experience, every smile, every tear, and every joy together. Until that moment, know that my love is constant, my heart is yours, and every beat echoes with the hope, anticipation, and devotion I feel for you. You are my forever Valentine, my dream come true, and my heart’s eternal companion.
+</div>
+</div>
+
+</div>
+
+<script>
+let currentPage = 1;
+function nextPage(pageNumber){
+  if(pageNumber !== currentPage) return;
+  document.getElementById("page"+pageNumber).classList.add("flipped");
+  currentPage++;
+}
+</script>
+
+</body>
+</html>
